@@ -67,7 +67,7 @@ Recruiter decisions are used as the best available proxy for ground truth. Appli
 
 This proxy has an important limitation: recruiter decisions are operational outcomes rather than independent ground truth and may themselves be related to recruiter behaviour and exposure to the scoring systems.
 
-The evaluation prioritizes continuous and ranking-based metrics such as ROC-AUC, PR-AUC, Precision@k, Recall@k, and Lift@k. These measures evaluate score quality without requiring a single production cutoff.
+The evaluation prioritizes continuous and ranking-based metrics such as ROC-AUC, PR-AUC, Precision@k, Recall@k, and Lift@k. ROC-AUC and PR-AUC assess overall ranking quality without requiring a single production cutoff. Precision@k, Recall@k, and Lift@k complement these metrics with a product-oriented view: in recruiting, review capacity is limited, so the quality of the highest-ranked applications is operationally important.
 
 Threshold-based precision, recall, specificity, F1, false-positive rate, false-negative rate, and confusion-matrix metrics are evaluated separately at an analytical operating point of `0.70`. This threshold is used for comparison and should not be interpreted as an optimized production threshold.
 
